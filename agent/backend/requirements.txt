@@ -1,0 +1,9 @@
+openai-agents
+openai
+fastapi
+uvicorn
+httpx
+python-dotenv
+structlog
+pydantic
+sse-starlette
